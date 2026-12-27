@@ -1,0 +1,36 @@
+{
+  "source": "https://www.kaggle.com/datasets/kingabzpro/heart-disease-from-cleveland",
+  "uploader": "kingabzpro",
+  "last_updated": "2020-12-07",
+  "kaggle_listed_license": "GPL 2",
+  "original_provenance": "UCI Heart Disease, Cleveland subset; https://doi.org/10.24432/C52P4X",
+  "shape": [
+    303,
+    14
+  ],
+  "missing_by_column": {
+    "age": 0,
+    "sex": 0,
+    "cp": 0,
+    "trestbps": 0,
+    "chol": 0,
+    "fbs": 0,
+    "restecg": 0,
+    "thalach": 0,
+    "exang": 0,
+    "oldpeak": 0,
+    "slope": 0,
+    "ca": 4,
+    "thal": 2,
+    "class": 0
+  },
+  "target_counts": {
+    "0": 164,
+    "1": 55,
+    "2": 36,
+    "3": 35,
+    "4": 13
+  },
+  "sha256": "4aaca4abc7dd70522606dd5457d48946a80df56971cee60266d907a1de62563f",
+  "comparison": "All 303 rows and 14 values per row match the downloaded UCI file after renaming class to num and parsing missing markers; numeric display and missing marker formatting differ."
+}

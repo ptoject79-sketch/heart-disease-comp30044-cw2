@@ -1,0 +1,161 @@
+{
+  "selected_model": "Logistic Regression",
+  "selection_rule": "Highest mean training 5-fold CV F1; recall then model name break exact ties",
+  "seed": 42,
+  "holdout_fraction": 0.2,
+  "training_rows": 242,
+  "test_rows": 61,
+  "test_used_for_selection": false,
+  "refit_on_full_dataset": false,
+  "metrics": {
+    "model": "Logistic Regression",
+    "accuracy": 0.8688524590163934,
+    "precision": 0.8125,
+    "recall": 0.9285714285714286,
+    "f1": 0.8666666666666667,
+    "roc_auc": 0.9664502164502166,
+    "average_precision": 0.9634351641401436,
+    "specificity": 0.8181818181818182,
+    "tn": 27,
+    "fp": 6,
+    "fn": 2,
+    "tp": 26
+  },
+  "intervals": {
+    "accuracy_wilson_95": [
+      0.7619811980700654,
+      0.932019227250999
+    ],
+    "recall_wilson_95": [
+      0.7735463743160095,
+      0.9801879358846942
+    ]
+  },
+  "cv_results": [
+    {
+      "model": "Logistic Regression",
+      "cv_f1": 0.8365444245676803,
+      "cv_f1_sd": 0.02550620767591018,
+      "cv_recall": 0.8098814229249012,
+      "cv_accuracy": 0.8551870748299321,
+      "candidates": 8,
+      "best_params": {
+        "model__C": 1,
+        "model__class_weight": "balanced"
+      }
+    },
+    {
+      "model": "Random Forest",
+      "cv_f1": 0.8010769859617826,
+      "cv_f1_sd": 0.046991124760521606,
+      "cv_recall": 0.7735177865612648,
+      "cv_accuracy": 0.8261904761904763,
+      "candidates": 12,
+      "best_params": {
+        "model__class_weight": null,
+        "model__max_depth": 4,
+        "model__min_samples_leaf": 3
+      }
+    },
+    {
+      "model": "SVM",
+      "cv_f1": 0.8270478059951744,
+      "cv_f1_sd": 0.03297287271810742,
+      "cv_recall": 0.78300395256917,
+      "cv_accuracy": 0.8511054421768707,
+      "candidates": 24,
+      "best_params": {
+        "model__C": 10,
+        "model__class_weight": null,
+        "model__gamma": 0.01,
+        "model__kernel": "rbf"
+      }
+    }
+  ],
+  "feature_order": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "positive_class": "Source class > 0",
+  "training_ranges": {
+    "age": [
+      29.0,
+      77.0
+    ],
+    "trestbps": [
+      94.0,
+      200.0
+    ],
+    "chol": [
+      126.0,
+      564.0
+    ],
+    "thalach": [
+      71.0,
+      202.0
+    ],
+    "oldpeak": [
+      0.0,
+      6.2
+    ]
+  },
+  "category_codes": {
+    "sex": [
+      0,
+      1
+    ],
+    "cp": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fbs": [
+      0,
+      1
+    ],
+    "restecg": [
+      0,
+      1,
+      2
+    ],
+    "exang": [
+      0,
+      1
+    ],
+    "slope": [
+      1,
+      2,
+      3
+    ],
+    "ca": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "thal": [
+      3,
+      6,
+      7
+    ]
+  },
+  "prediction_threshold": "Estimator default: probability >= 0.5 for LR/RF; decision margin >= 0 for SVM",
+  "limitations": [
+    "Single small historical cohort",
+    "No external validation",
+    "SVM margin is not a calibrated probability",
+    "Tuned CV scores are selection estimates, not unbiased generalisation estimates"
+  ]
+}
